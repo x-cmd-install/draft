@@ -41,18 +41,18 @@ Total: **37,378** lines of code across **411** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 453 · **Open PRs**: 1 · **Closed issues**: 31 · **Open issues**: 19 · **Commits**: 569
+- **Releases**: 60 · **Merged PRs**: 453 · **Open PRs**: 2 · **Closed issues**: 31 · **Open issues**: 19 · **Commits**: 569
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 4 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-01 | 3 | 15 | 1 | 0 | 0 | 17 |
-| 90d | 2026-09-01 | 3 | 16 | 1 | 0 | 0 | 17 |
-| last180d | 2026-06-03 | 4 | 21 | 1 | 0 | 0 | 22 |
-| 360d | 2025-12-05 | 5 | 73 | 1 | 0 | 0 | 74 |
-| last720d | 2024-12-10 | 19 | 170 | 1 | 3 | 3 | 174 |
+| 30d | 2026-11-01 | 1 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 3 | 15 | 2 | 0 | 0 | 17 |
+| 90d | 2026-09-02 | 3 | 16 | 2 | 0 | 0 | 17 |
+| last180d | 2026-06-04 | 4 | 21 | 2 | 0 | 0 | 22 |
+| 360d | 2025-12-06 | 5 | 73 | 2 | 0 | 0 | 74 |
+| last720d | 2024-12-11 | 18 | 170 | 2 | 3 | 3 | 173 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **37,378** lines of code across **411** files in the top 5 languages.
 | [draft-linux-arm64](https://github.com/Azure/draft/releases/download/v0.17.18/draft-linux-arm64) | 90.1 MiB | `native/linux/arm64` |
 | [draft-windows-amd64.exe](https://github.com/Azure/draft/releases/download/v0.17.18/draft-windows-amd64.exe) | 96.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/draft). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.17.18` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for draft lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `draft` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for draft lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:06Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:43:54Z._
