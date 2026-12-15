@@ -47,12 +47,12 @@ x install draft
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 2 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-15 | 2 | 12 | 2 | 0 | 0 | 7 |
-| 90d | 2026-09-15 | 3 | 16 | 2 | 0 | 0 | 17 |
-| last180d | 2026-06-17 | 4 | 20 | 2 | 0 | 0 | 21 |
-| 360d | 2025-12-19 | 5 | 64 | 2 | 0 | 0 | 63 |
-| last720d | 2024-12-24 | 18 | 165 | 2 | 3 | 2 | 171 |
+| 30d | 2026-11-15 | 1 | 2 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-16 | 2 | 11 | 2 | 0 | 0 | 7 |
+| 90d | 2026-09-16 | 3 | 16 | 2 | 0 | 0 | 17 |
+| last180d | 2026-06-18 | 3 | 20 | 2 | 0 | 0 | 21 |
+| 360d | 2025-12-20 | 5 | 64 | 2 | 0 | 0 | 63 |
+| last720d | 2024-12-25 | 18 | 165 | 2 | 3 | 2 | 171 |
 
 ## Release 资产
 
@@ -64,14 +64,6 @@ x install draft
 | [draft-linux-arm64](https://github.com/Azure/draft/releases/download/v0.17.18/draft-linux-arm64) | 90.1 MiB | `native/linux/arm64` |
 | [draft-windows-amd64.exe](https://github.com/Azure/draft/releases/download/v0.17.18/draft-windows-amd64.exe) | 96.4 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/draft) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.17.18` | ✅ latest |
-
 ## 改进这些数据
 
 draft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `draft` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -81,4 +73,4 @@ draft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:21:07Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:42:49Z._
