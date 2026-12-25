@@ -40,3 +40,15 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: draft-bin
+  binname: draft-bin
+  visiblename: draft-bin
+  version: 0.17.6
+  origversion: 0.17.6-1
+  status: outdated
+  summary: Draft client
+  maintainers:
+    - balkian@aur
+  licenses:
+    - MIT
