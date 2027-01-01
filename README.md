@@ -47,12 +47,12 @@ Total: **37,378** lines of code across **411** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 1 | 3 | 2 | 0 | 0 | 3 |
-| 90d | 2026-10-02 | 3 | 15 | 3 | 0 | 0 | 17 |
-| last180d | 2026-07-04 | 3 | 19 | 3 | 0 | 0 | 21 |
-| 360d | 2026-01-05 | 5 | 62 | 3 | 0 | 0 | 59 |
-| last720d | 2025-01-10 | 18 | 161 | 3 | 3 | 2 | 165 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 1 | 3 | 2 | 0 | 0 | 3 |
+| 90d | 2026-10-03 | 3 | 15 | 3 | 0 | 0 | 17 |
+| last180d | 2026-07-05 | 3 | 19 | 3 | 0 | 0 | 21 |
+| 360d | 2026-01-06 | 5 | 62 | 3 | 0 | 0 | 59 |
+| last720d | 2025-01-11 | 18 | 161 | 3 | 3 | 2 | 165 |
 
 ## Release assets
 
@@ -64,6 +64,14 @@ Total: **37,378** lines of code across **411** files in the top 5 languages.
 | [draft-linux-arm64](https://github.com/Azure/draft/releases/download/v0.17.18/draft-linux-arm64) | 90.1 MiB | `native/linux/arm64` |
 | [draft-windows-amd64.exe](https://github.com/Azure/draft/releases/download/v0.17.18/draft-windows-amd64.exe) | 96.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/draft). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.17.18` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for draft lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `draft` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +81,4 @@ Install metadata for draft lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:48:46Z._
